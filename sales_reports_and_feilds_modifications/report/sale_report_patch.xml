@@ -1,0 +1,16 @@
+<odoo>
+    <data>
+
+<!--        &lt;!&ndash; Safe patch to prevent incoterm missing error &ndash;&gt;-->
+<!--        <template id="sale_order_incoterm_patch" inherit_id="sale.report_saleorder_document">-->
+
+<!--            &lt;!&ndash; Inject a dummy variable before rendering &ndash;&gt;-->
+<!--            <xpath expr="//t[@t-call='web.external_layout']" position="before">-->
+<!--                <t t-set="incoterm_safe"-->
+<!--                   t-value="getattr(doc, 'incoterm', False) or getattr(doc, 'incoterm_id', False) or False"/>-->
+<!--            </xpath>-->
+
+<!--        </template>-->
+
+    </data>
+</odoo>

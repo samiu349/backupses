@@ -1,0 +1,33 @@
+<odoo>
+    <data>
+
+        <template id="report_saleorder_document_inherit" inherit_id="sale.report_saleorder_document">
+
+            <xpath expr="//div[@id='informations']" position="inside">
+
+                <div class="col" t-if="doc.subject">
+                    <strong>Subject:</strong>
+                    <div t-esc="doc.subject"/>
+                </div>
+
+                <div class="col" t-if="doc.project_id">
+                    <strong>Project:</strong>
+                    <div t-field="doc.project_id.name"/>
+                </div>
+
+                <div class="col" t-if="doc.contact_person_id">
+                    <strong>Contact Person:</strong>
+                    <div t-field="doc.contact_person_id.name"/>
+                </div>
+
+                <div class="col" t-if="doc.employee_id">
+                    <strong>Sales Employee:</strong>
+                    <div t-field="doc.employee_id.name"/>
+                </div>
+
+            </xpath>
+
+        </template>
+
+    </data>
+</odoo>
